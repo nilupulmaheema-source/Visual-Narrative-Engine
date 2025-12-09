@@ -1,15 +1,22 @@
-### Hi, I'm Nilupul. 👋
-**Visual Storyteller | Electronic Engineer**
+# Visual Narrative Engine: "The Last Botanist"
 
-I use engineering logic to control creative AI tools.
+### The Concept
+A consistency test using Midjourney v6. The goal was to keep a specific character (Unit-734) looking exactly the same across 5 different camera angles and lighting setups.
 
-Coming from a background in Electronics and Pre-Sales, I don't just "write" prompts—I build them like code. I treat Generative AI as a system with parameters that need to be tuned, not just a magic box. My goal is to get consistent, specific results that match a client's brief, rather than just random pretty images.
+**The Story:** A rusty sanitation droid in a cyberpunk city discovers the last living flower and decides to protect it.
 
-**My Stack:**
-* **Tech:** Python, Machine Learning, Automation
-* **GenAI:** Midjourney, DALL-E 3, Kling AI (Video), Stable Diffusion
-* **Focus:** Character Consistency, Narrative Sequencing, Prompt Logic
+### The Engineering Approach
+Instead of rolling the dice on random prompts, I used a modular prompt structure.
 
-**Why an Engineer for Creative Work?**
-* **I understand "Computer Vision":** My research on autonomous drones (using YOLO models) taught me how machines interpret images. I know how to speak the model's language to get the composition I want.
-* **I build what clients actually need:** In my previous role at Tyax, my job was translating vague customer requests into precise technical Bills of Materials. I do the same thing here: translating vague creative ideas into precise visual outputs.
+**1. The "Constant" (Character Object)**
+I defined the robot with fixed keywords that I never changed:
+> *spherical body, matte orange rusted metal, single glowing blue lens, caterpillar treads*
+
+**2. The "Variables" (Environment)**
+I changed the lighting and angle while locking the character seed.
+* *Shot 1:* Wide Angle + High Contrast (Isolation)
+* *Shot 3:* Macro Lens + Soft Focus (Discovery)
+
+### Files in this Repo
+* `/Story_1_The_Last_Botanist`: The final 5 frames.
+* `Prompt_Log.md`: The exact prompts I used, including the failures and how I fixed them.
